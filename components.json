@@ -1,0 +1,41 @@
+{
+  "$schema": "https://ui.shadcn.com/schema.json",
+  "style": "default",
+  "rsc": false,
+  "tsx": false,
+  "tailwind": {
+    "config": "tailwind.config.js",
+    "css": "src/index.css",
+    "baseColor": "slate",
+    "cssVariables": true,
+    "prefix": ""
+  },
+  "aliases": {
+    "components": "@/components",
+    "utils": "@/lib/utils"
+  },
+  "registries": {
+    "@animate-ui": "https://animate-ui.com/r/{name}.json",
+    "@8bitcn": "https://www.8bitcn.com/r/{name}.json",
+    "@aceternity": "https://ui.aceternity.com/registry/{name}.json",
+    "@ai-elements": "https://registry.ai-sdk.dev/{name}.json",
+    "@better-upload": "https://better-upload.com/r/{name}.json",
+    "@blocks": "https://blocks.so/r/{name}.json",
+    "@creative-tim": "https://www.creative-tim.com/ui/r/{name}.json",
+    "@cult-ui": "https://cult-ui.com/r/{name}.json",
+    "@hooks": "https://shadcn-hooks.vercel.app/r/{name}.json",
+    "@kibo-ui": "https://www.kibo-ui.com/r/{name}.json",
+    "@lens-blocks": "https://lensblocks.com/r/{name}.json",
+    "@limeplay": "https://limeplay.winoffrg.dev/r/{name}.json",
+    "@mui-treasury": "https://mui-treasury.com/r/{name}.json",
+    "@motion-primitives": "https://motion-primitives.com/c/registry.json",
+    "@ncdai": "https://chanhdai.com/r/{name}.json",
+    "@oui": "https://oui.mw10013.workers.dev/r/{name}.json",
+    "@plate": "https://platejs.org/r/{name}.json",
+    "@paceui": "https://ui.paceui.com/r/{name}.json",
+    "@prompt-kit": "https://www.prompt-kit.com/c/registry.json",
+    "@prosekit": "https://prosekit.dev/r/{name}.json",
+    "@scrollxui": "https://www.scrollxui.dev/registry/{name}.json",
+    "@shadcn-studio": "https://shadcnstudio.com/r/{name}.json"
+  }
+}
